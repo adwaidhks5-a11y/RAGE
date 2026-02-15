@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RAGE OP | Gamer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background: linear-gradient(135deg, #0f0f0f, #1a0000, #000000);
+            color: white;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 60px;
+            background: black;
+        }
+
+        nav h2 {
+            color: #ff2e63;
+            letter-spacing: 3px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        nav ul li:hover {
+            color: #ff2e63;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 80px;
+            background: linear-gradient(to right, #ff2e63, #ff8c00);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .hero h3 {
+            margin: 20px 0;
+            color: #ff2e63;
+            letter-spacing: 5px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            color: #cccccc;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            background: #ff2e63;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ff004c;
+            transform: scale(1.05);
+        }
+
+        /* Responsive */
+        @media(max-width: 768px){
+            .hero h1{
+                font-size: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>RAGE OP</h2>
+        <ul>
+            <li>HOME</li>
+            <li>ABOUT</li>
+            <li>GALLERY</li>
+            <li>CONTACT</li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>RAGE OP</h1>
+        <h3>// PRO GAMER //</h3>
+        <p>
+            Competitive gamer dominating the battlefield with skill, strategy, and unstoppable rage. 
+            Specializing in FPS, battle royale, and high-intensity multiplayer games. 
+            Victory is not an option — it's the only outcome.
+        </p>
+        <a href="https://www.youtube.com/@LGXRAGE" target="_blank">
+    <button class="btn">VIEW MY GAMEPLAY</button>
+</a>
+    </section>
+
+</body>
+</html>
+
